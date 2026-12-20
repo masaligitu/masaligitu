@@ -1,7 +1,7 @@
 # Hi there, I'm Ali Furqon
 ### Full-Stack Developer | Python (FastAPI) | PHP | TypeScript | React | AI-Augmented Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali_Furqon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-furqon-280596372/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-Ali_Furqon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-furqon-280596372/)
 [![Upwork](https://img.shields.io/badge/Upwork-Profile-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)

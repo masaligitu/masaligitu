@@ -1,4 +1,4 @@
-# Hi there, I'm Ali Furqon
+# Ali Furqon
 ### Full-Stack Developer | Python (FastAPI) | PHP | TypeScript | React | AI-Augmented Engineering
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-Ali_Furqon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-furqon-280596372/)
@@ -11,16 +11,24 @@
 
 ---
 
-### About Me
+### Engineering Summary
 
-Full-Stack Developer with **8 years of production experience** in **Python (FastAPI)** and **PHP**, plus **React**, **TypeScript**, and **React Native**. Based in **Kendal, Indonesia (UTC+7)** — available for remote contract, B2B/EOR, and full-time **async, written-first** engineering roles.
+Full-Stack Developer with **8 years of production experience** across **Python (FastAPI)**, **PHP**, **React**, **TypeScript**, and **React Native**. Based in **Kendal, Indonesia (UTC+7)** — available for remote full-time, B2B contractor, and EOR roles with **async, written-first** engineering teams.
 
-What I build and run in production:
-- **Enterprise ERP (React, Python/FastAPI, PHP):** Accounting ledger, purchase orders, and budgeting with idempotency locks replacing manual spreadsheets.
-- **WhatsApp AI Customer Service:** Dockerized WhatsApp gateway connected to an LLM with RAG that answers client questions automatically, plus purchase order webhooks.
-- **Mobile Field Attendance:** React Native / Expo app with on-device Google ML Kit face verification (`<300ms`) and offline-first SQLite sync queue, processing 1,500+ daily check-ins.
-- **Trading & Web Systems:** Real-time MT5 contest dashboard monitoring 165+ trading accounts, Telegram bots, WordPress/WooCommerce custom PHP integrations, and Linux VPS infrastructure (Ubuntu, Docker, Nginx).
-- **Open Source — [`agent-harness-ts`](https://github.com/masaligitu/agent-harness-ts):** TypeScript agent runtime and evaluation harness with Zod decision contracts and automated failure evals.
+- **Architecture & Reliability:** Idempotency-protected financial workflows, offline-first mobile sync queues, and containerized production deployments on Linux VPS.
+- **AI-Augmented Delivery:** Build LLM + RAG services, agentic workflows, and automated evaluation suites (`Promptfoo`, `Zod` contracts) so AI-assisted shipping never compromises correctness.
+
+---
+
+### Production Systems & Open Source
+
+| System | Stack & Architecture | Verified Scope |
+| :--- | :--- | :--- |
+| **Enterprise ERP & Accounting** | React, Python (FastAPI), PHP, MySQL | Accounting ledger, purchase orders, and budgeting with idempotency locks replacing manual spreadsheets |
+| **WhatsApp AI Customer Service** | Docker, Python, LLM + RAG, Webhooks | Automated client Q&A over company knowledge base plus purchase order webhook integration |
+| **Mobile Field Attendance** | React Native (Expo), Google ML Kit, SQLite | On-device face verification (`<300ms`) and offline-first sync queue processing `1,500+` daily check-ins |
+| **MT5 Trading Monitor** | Python, WebSockets / Real-Time Dashboard | Live telemetry dashboard monitoring `165+` trading accounts concurrently |
+| **[`agent-harness-ts`](https://github.com/masaligitu/agent-harness-ts)** *(Open Source)* | TypeScript, Zod, Automated Evals | Agent runtime and evaluation harness enforcing schema contracts and failure evals |
 
 ---
 
@@ -45,21 +53,21 @@ What I build and run in production:
 
 ---
 
-### Tech Stack & Tools
+### Tech Stack & Infrastructure
 
 | Category | Technologies |
 | :--- | :--- |
 | **Backend & APIs** | Python (FastAPI), PHP (Laravel / Custom), Node.js, RESTful APIs, Webhooks |
 | **Frontend & Mobile** | React, TypeScript, JavaScript (ES6+), Vue.js, Tailwind CSS, React Native (Expo) |
-| **AI & Agents** | OpenAI API, Anthropic Claude, RAG Pipelines, MCP, Agent Evals (Promptfoo), Zod |
+| **AI & Evaluation** | OpenAI API, Anthropic Claude, RAG Pipelines, MCP, Promptfoo, Zod Contracts |
 | **Databases & Cache** | MySQL, MariaDB, PostgreSQL, SQLite, Redis |
 | **Infra & Automation** | Docker, Linux/Ubuntu, Nginx, Git/GitHub, Web Scraping, Telegram/WhatsApp Bots |
 
 ---
 
-### Get In Touch
+### Contact & Collaboration
 
 - **Email:** `masali.dev91@gmail.com`
 - **LinkedIn:** [linkedin.com/in/ali-furqon-280596372](https://www.linkedin.com/in/ali-furqon-280596372/)
 - **Upwork:** [Ali Furqon on Upwork](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)
-- **Location & Work Mode:** Kendal, Indonesia (UTC+7) | Remote, Written-First / Async Collaboration
+- **Location & Work Style:** Kendal, Indonesia (UTC+7) | Remote, Async & Written-First

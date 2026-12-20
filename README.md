@@ -1,50 +1,65 @@
-# Hi there, I'm Ali Furqon 👋
-### Full Stack Engineer & Automation Specialist
+# Hi there, I'm Ali Furqon
+### Full-Stack Developer | Python (FastAPI) | PHP | TypeScript | React | AI-Augmented Engineering
 
-[![Upwork Profile](https://img.shields.io/badge/Upwork-Verified_Freelancer-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
-[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)](https://vuejs.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali_Furqon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-furqon-280596372/)
+[![Upwork](https://img.shields.io/badge/Upwork-Profile-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-I am a passionate **Full Stack Web Developer** and **Automation Specialist** with solid experience building production-grade web applications, enterprise portals, high-performance REST APIs, and reliable data automation pipelines.
+Full-Stack Developer with **8 years of production experience** in **Python (FastAPI)** and **PHP**, plus **React**, **TypeScript**, and **React Native**. Based in **Kendal, Indonesia (UTC+7)** — available for remote contract, B2B/EOR, and full-time **async, written-first** engineering roles.
 
-- 💼 Currently developing enterprise solutions and property management platforms.
-- ⚡ Deep expertise in **Laravel**, **PHP**, **Vue.js**, **MySQL**, and **Python**.
-- 🎯 Focused on writing clean, maintainable, and scalable code that solves real business challenges.
-- 🌍 Available for international freelance projects & contracts on **Upwork**.
+What I build and run in production:
+- **Enterprise ERP (React, Python/FastAPI, PHP):** Accounting ledger, purchase orders, and budgeting with idempotency locks replacing manual spreadsheets.
+- **WhatsApp AI Customer Service:** Dockerized WhatsApp gateway connected to an LLM with RAG that answers client questions automatically, plus purchase order webhooks.
+- **Mobile Field Attendance:** React Native / Expo app with on-device Google ML Kit face verification (`<300ms`) and offline-first SQLite sync queue, processing 1,500+ daily check-ins.
+- **Trading & Web Systems:** Real-time MT5 contest dashboard monitoring 165+ trading accounts, Telegram bots, WordPress/WooCommerce custom PHP integrations, and Linux VPS infrastructure (Ubuntu, Docker, Nginx).
+- **Open Source — [`agent-harness-ts`](https://github.com/masaligitu/agent-harness-ts):** TypeScript agent runtime and evaluation harness with Zod decision contracts and automated failure evals.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### Verified AI Certifications (9 Credentials)
 
-| Category | Technologies & Tools |
+#### OpenAI Academy (`100%` Score — Verified via Accredible)
+| Certification | Credential ID | Verify |
+| :--- | :--- | :--- |
+| **Build With AI - OpenAI API Pathway Completion** (All 5/5 Paths) | `204750006` | [Verify Credential](https://oaiacademy.credential.net/9fdd3ea9-d8b8-496b-87e6-13cc619c6e98) |
+| **Evaluate AI Applications** (`20/20`) | `204747492` | [Verify Credential](https://oaiacademy.credential.net/8895f47d-7375-41db-baff-ffb3d907fdc7) |
+| **Design and Build Agentic Systems** (`20/20`) | `204748390` | [Verify Credential](https://oaiacademy.credential.net/8ed1ea50-91d9-4a61-85bf-bbec8d11ca97) |
+| **Build with Retrieval-Augmented Generation** (`20/20`) | `204748989` | [Verify Credential](https://oaiacademy.credential.net/07143414-da36-4824-8ee0-9a3f1eaa36f3) |
+| **Optimize AI Application Performance** (`20/20`) | `204749497` | [Verify Credential](https://oaiacademy.credential.net/fbf56cf7-7117-45fe-89e6-36ff2a64fd30) |
+| **Scope AI Solutions** (`20/20`) | `204749973` | [Verify Credential](https://oaiacademy.credential.net/06447348-6c8b-422e-867c-b3da591aadbe) |
+
+#### Anthropic Claude Academy (`100%` Score)
+| Certification | Score | Verify |
+| :--- | :--- | :--- |
+| **Claude Code in action** | `8/8` (`100%`) | [Verify Badge](https://academy.claude.com/badges/9219f3dc-4110-4695-97c5-dda6c82fced0) |
+| **Introduction to Model Context Protocol** | `7/7` (`100%`) | [Verify Badge](https://academy.claude.com/badges/bec30f9f-59cd-4295-8a45-806d17ab800a) |
+| **Introduction to evals** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/badges/285d8701-99c7-47a8-bfb6-294079dba89d) |
+
+---
+
+### Tech Stack & Tools
+
+| Category | Technologies |
 | :--- | :--- |
-| **Backend** | PHP (7.x / 8.x), Laravel Framework, Node.js, Python, RESTful APIs, OOP |
-| **Frontend** | JavaScript (ES6+), Vue.js, Blade, Tailwind CSS, Bootstrap, HTML5/CSS3 |
-| **Database & Cache** | MySQL, MariaDB, PostgreSQL, Redis, Query Optimization |
-| **Automation & Scraping** | Python (Requests, BeautifulSoup, Selenium), Web Scraping, Cron Jobs, ETL Pipelines |
-| **DevOps & Tools** | Git, GitHub, Docker, Linux/Ubuntu, Nginx, Apache, Postman |
+| **Backend & APIs** | Python (FastAPI), PHP (Laravel / Custom), Node.js, RESTful APIs, Webhooks |
+| **Frontend & Mobile** | React, TypeScript, JavaScript (ES6+), Vue.js, Tailwind CSS, React Native (Expo) |
+| **AI & Agents** | OpenAI API, Anthropic Claude, RAG Pipelines, MCP, Agent Evals (Promptfoo), Zod |
+| **Databases & Cache** | MySQL, MariaDB, PostgreSQL, SQLite, Redis |
+| **Infra & Automation** | Docker, Linux/Ubuntu, Nginx, Git/GitHub, Web Scraping, Telegram/WhatsApp Bots |
 
 ---
 
-### 🚀 What I Can Deliver for Your Business
+### Get In Touch
 
-- **End-to-End Web Applications:** Building full-stack systems from scratch or scaling existing codebases.
-- **RESTful API Development & Third-Party Integration:** Payment gateways, CRM integrations, and webhooks.
-- **Web Scraping & Workflow Automation:** Custom bots and data scrapers to automate repetitive tasks and aggregate intelligence.
-- **Bug Fixing & Legacy Code Refactoring:** Rapidly troubleshooting broken features, fixing database bottlenecks, and updating deprecated packages.
-
----
-
-### 📬 Get In Touch
-
-- 💼 **Hire me on Upwork:** [Ali Furqon on Upwork](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)
-- 📍 **Location:** Central Java, Indonesia (UTC+7)
-- 🤝 **Work Mode:** Remote / Asynchronous Communication
+- **Email:** `masali.dev91@gmail.com`
+- **LinkedIn:** [linkedin.com/in/ali-furqon-280596372](https://www.linkedin.com/in/ali-furqon-280596372/)
+- **Upwork:** [Ali Furqon on Upwork](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)
+- **Location & Work Mode:** Kendal, Indonesia (UTC+7) | Remote, Written-First / Async Collaboration

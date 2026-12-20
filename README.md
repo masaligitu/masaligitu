@@ -34,6 +34,7 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 | **WhatsApp AI Customer Service** | Docker, Python, LLM + RAG, Webhooks | Automated client Q&A over company knowledge base plus purchase order webhook integration |
 | **Mobile Field Attendance** | React Native (Expo), Google ML Kit, SQLite | On-device face verification (`<300ms`) and offline-first sync queue processing `1,500+` daily check-ins |
 | **MT5 Trading Monitor** | Python, WebSockets / Real-Time Dashboard | Live telemetry dashboard monitoring `165+` trading accounts concurrently |
+| **Multi-Chain USDT Wallet** | BSC & Solana, Self-Hosted Multi-Chain Architecture | Built a self-hosted USDT wallet supporting BSC and Solana networks (personal R&D) |
 | **[`agent-harness-ts`](https://github.com/masaligitu/agent-harness-ts)** *(Open Source)* | TypeScript, Zod, Automated Evals | Agent runtime and evaluation harness enforcing schema contracts and failure evals |
 
 ---

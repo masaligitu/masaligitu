@@ -39,7 +39,7 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 
 ---
 
-### Verified AI Certifications (9 Credentials)
+### Verified AI Certifications (12 Credentials)
 
 #### OpenAI Academy (`100%` Score — Verified via Accredible)
 | Certification | Credential ID | Verify |
@@ -57,6 +57,9 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 | **Claude Code in action** | `8/8` (`100%`) | [Verify Badge](https://academy.claude.com/badges/9219f3dc-4110-4695-97c5-dda6c82fced0) |
 | **Introduction to Model Context Protocol** | `7/7` (`100%`) | [Verify Badge](https://academy.claude.com/badges/bec30f9f-59cd-4295-8a45-806d17ab800a) |
 | **Introduction to evals** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/badges/285d8701-99c7-47a8-bfb6-294079dba89d) |
+| **Claude Code 101** | `4/4` (`100%`) | [Verify Badge](https://academy.claude.com/badges/a8b3b760-94b6-488a-b758-e217541ed09c) |
+| **Model Context Protocol: Advanced topics** | `10/10` (`100%`) | [Verify Badge](https://academy.claude.com/badges/fd098d95-cc36-4f3c-96f2-17a0c5ac7573) |
+| **Tool use with the Messages API** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/badges/dd225aae-808d-4bf7-8238-96c92970001d) |
 
 ---
 

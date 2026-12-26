@@ -1,6 +1,7 @@
 # Ali Furqon
 ### Full-Stack Developer | Python (FastAPI) | PHP | TypeScript | React | AI-Augmented Engineering
 
+[![Certificates Hub](https://img.shields.io/badge/Certificates-certificate.masali.dev-38bdf8?style=for-the-badge)](https://certificate.masali.dev)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-Ali_Furqon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-furqon-280596372/)
 [![Upwork](https://img.shields.io/badge/Upwork-Profile-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
@@ -39,7 +40,8 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 
 ---
 
-### Verified AI Certifications (12 Credentials)
+### Verified AI & Cloud Certifications (18 Credentials)
+> Interactive 3D Credential Hub: **[certificate.masali.dev](https://certificate.masali.dev)**
 
 #### OpenAI Academy (`100%` Score — Verified via Accredible)
 | Certification | Credential ID | Verify |
@@ -61,6 +63,16 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 | **Model Context Protocol: Advanced topics** | `10/10` (`100%`) | [Verify Badge](https://academy.claude.com/badges/fd098d95-cc36-4f3c-96f2-17a0c5ac7573) |
 | **Tool use with the Messages API** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/badges/dd225aae-808d-4bf7-8238-96c92970001d) |
 
+#### Cloud & Enterprise AI (Google Cloud, Microsoft, IBM, AWS)
+| Provider | Certification / Credential | Verification |
+| :--- | :--- | :--- |
+| **IBM SkillsBuild** | **Getting Started with Generative AI** (`Credly Digital Badge`) | [Verify on Credly](https://www.credly.com/badges/1ee424bb-230d-4fc2-98ad-a1cf5a8eb62b) |
+| **Microsoft Learn** | **Introduction to Generative AI and Agents** (`100%` Score) | [Verify Achievement](https://learn.microsoft.com/en-us/users/alifurqon-3791/achievements) |
+| **Google Cloud** | **Introduction to Generative AI** | [Verify Profile](https://www.skills.google/public_profiles/ef3ea570-55a5-4a91-b9b0-e160a5d338d0) |
+| **Google Cloud** | **Introduction to Large Language Models** | [Verify Profile](https://www.skills.google/public_profiles/ef3ea570-55a5-4a91-b9b0-e160a5d338d0) |
+| **Google Cloud** | **Responsible AI: Applying AI Principles with Google Cloud** | [Verify Profile](https://www.skills.google/public_profiles/ef3ea570-55a5-4a91-b9b0-e160a5d338d0) |
+| **AWS Skill Builder** | **Introduction to Generative AI - Art of the Possible** | [Course Credential](https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U) |
+
 ---
 
 ### Tech Stack & Infrastructure
@@ -77,6 +89,7 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 
 ### Contact & Collaboration
 
+- **Certificates Hub:** [certificate.masali.dev](https://certificate.masali.dev)
 - **Email:** `masali.dev91@gmail.com`
 - **LinkedIn:** [linkedin.com/in/ali-furqon-280596372](https://www.linkedin.com/in/ali-furqon-280596372/)
 - **Upwork:** [Ali Furqon on Upwork](https://www.upwork.com/freelancers/~01282d8ef5e98b65d9)

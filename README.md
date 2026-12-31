@@ -63,12 +63,12 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 #### Anthropic Claude Academy (`100%` Score)
 | Certification | Score | Verify |
 | :--- | :--- | :--- |
-| **Claude Code in action** | `8/8` (`100%`) | [Verify Badge](https://academy.claude.com/badges/9219f3dc-4110-4695-97c5-dda6c82fced0) |
-| **Introduction to Model Context Protocol** | `7/7` (`100%`) | [Verify Badge](https://academy.claude.com/badges/bec30f9f-59cd-4295-8a45-806d17ab800a) |
-| **Introduction to evals** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/badges/285d8701-99c7-47a8-bfb6-294079dba89d) |
-| **Claude Code 101** | `4/4` (`100%`) | [Verify Badge](https://academy.claude.com/badges/a8b3b760-94b6-488a-b758-e217541ed09c) |
-| **Model Context Protocol: Advanced topics** | `10/10` (`100%`) | [Verify Badge](https://academy.claude.com/badges/fd098d95-cc36-4f3c-96f2-17a0c5ac7573) |
-| **Tool use with the Messages API** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/badges/dd225aae-808d-4bf7-8238-96c92970001d) |
+| **Claude Code in action** | `8/8` (`100%`) | [Verify Badge](https://academy.claude.com/verify/caaf8c1991aabd0d8c04cc54cbea30b8) |
+| **Introduction to Model Context Protocol** | `7/7` (`100%`) | [Verify Badge](https://academy.claude.com/verify/62e4df743419d4e6449fae26986ff5e9) |
+| **Introduction to evals** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/verify/ec9124955877b699e3b3c477d8512001) |
+| **Claude Code 101** | `4/4` (`100%`) | [Verify Badge](https://academy.claude.com/verify/c6e5ec93a3b46a4d44ed1382b3cc24d6) |
+| **Model Context Protocol: Advanced topics** | `10/10` (`100%`) | [Verify Badge](https://academy.claude.com/verify/a50485927a4c18ce00b5fefd0015bf04) |
+| **Tool use with the Messages API** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/verify/469ad9cb7fc43d86a1edb660911454a5) |
 
 #### Cloud & Enterprise AI (Google Cloud, Microsoft, IBM, AWS)
 | Provider | Certification / Credential | Verification |

@@ -43,6 +43,8 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 
 | **[`webhook-relay-py`](https://github.com/masaligitu/webhook-relay-py)** *(Open Source)* | Python, FastAPI, HMAC, Docker, CI | Webhook relay with HMAC-SHA256 replay protection, exponential backoff retries, and DLQ replay (`9/9` pytest, `v1.0.0`) |
 
+| **[`woo-checkout-audit`](https://github.com/masaligitu/woo-checkout-audit)** *(Open Source)* | PHP 8.1+, CLI, Zero-Dep, CI | WooCommerce checkout diagnostic CLI auditing cache exclusions, autoload bloat, DB queries, and failed webhooks (`v1.0.0`) |
+
 ---
 
 ### Verified AI & Cloud Certifications (18 Credentials)

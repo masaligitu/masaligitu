@@ -39,6 +39,8 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 | **Real-Time Multilingual Meeting Assistant** *(Personal R&D)* | Python, WebSockets, WASAPI Loopback, LLMs | Native Windows desktop app with streaming STT, 26 domain keyterm boosts, rolling 10-turn LLM memory, 6-way intent classification, context-aware translation, Markdown transcript logs, and offline eval suite (50 scenarios + 10 stress tests) |
 | **[`agent-harness-ts`](https://github.com/masaligitu/agent-harness-ts)** *(Open Source)* | TypeScript, Zod, Automated Evals | Agent runtime and evaluation harness enforcing schema contracts and failure evals |
 
+| **[`idempotency-guard`](https://github.com/masaligitu/idempotency-guard)** *(Open Source)* | TypeScript, Zero-Dep, Node Test, CI | Idempotency guard preventing duplicate webhooks, double orders, and concurrent replay requests (`13/13` tests, `v1.0.0`) |
+
 ---
 
 ### Verified AI & Cloud Certifications (18 Credentials)

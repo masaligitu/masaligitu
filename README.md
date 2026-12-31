@@ -41,6 +41,8 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 
 | **[`idempotency-guard`](https://github.com/masaligitu/idempotency-guard)** *(Open Source)* | TypeScript, Zero-Dep, Node Test, CI | Idempotency guard preventing duplicate webhooks, double orders, and concurrent replay requests (`13/13` tests, `v1.0.0`) |
 
+| **[`webhook-relay-py`](https://github.com/masaligitu/webhook-relay-py)** *(Open Source)* | Python, FastAPI, HMAC, Docker, CI | Webhook relay with HMAC-SHA256 replay protection, exponential backoff retries, and DLQ replay (`9/9` pytest, `v1.0.0`) |
+
 ---
 
 ### Verified AI & Cloud Certifications (18 Credentials)

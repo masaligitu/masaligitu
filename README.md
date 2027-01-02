@@ -36,6 +36,7 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 | **Mobile Field Attendance** | React Native (Expo), Google ML Kit, SQLite | On-device face verification (`<300ms`) and offline-first sync queue processing `1,500+` daily check-ins |
 | **MT5 Trading Monitor** | Python, WebSockets / Real-Time Dashboard | Live telemetry dashboard monitoring `165+` trading accounts concurrently |
 | **Multi-Chain USDT Wallet** | BSC & Solana, Self-Hosted Multi-Chain Architecture | Built a self-hosted USDT wallet supporting BSC and Solana networks (personal R&D) |
+| **QuantRelay — MCP & OAuth 2.1 Trading Bridge** *(Personal R&D)* | Python (FastAPI), Go, MCP, WebSockets, OAuth 2.1 | Multi-tenant OAuth 2.1 authorization server and Streamable HTTP MCP proxy connecting LLM clients to MetaTrader 5 via outbound WSS relay tunnels with tenant isolation, policy guardrails, encrypted local credential storage, and Python/Go test suites |
 | **Real-Time Multilingual Meeting Assistant** *(Personal R&D)* | Python, WebSockets, WASAPI Loopback, LLMs | Native Windows desktop app with streaming STT, 26 domain keyterm boosts, rolling 10-turn LLM memory, 6-way intent classification, context-aware translation, Markdown transcript logs, and offline eval suite (50 scenarios + 10 stress tests) |
 | **[`agent-harness-ts`](https://github.com/masaligitu/agent-harness-ts)** *(Open Source)* | TypeScript, Zod, Automated Evals | Agent runtime and evaluation harness enforcing schema contracts and failure evals |
 

@@ -48,7 +48,7 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 
 ---
 
-### Verified AI & Cloud Certifications (18 Credentials)
+### Verified AI & Cloud Certifications (19 Credentials)
 > Interactive 3D Credential Hub: **[certificate.masali.dev](https://certificate.masali.dev)**
 
 #### OpenAI Academy (`100%` Score — Verified via Accredible)
@@ -71,7 +71,7 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 | **Model Context Protocol: Advanced topics** | `10/10` (`100%`) | [Verify Badge](https://academy.claude.com/verify/a50485927a4c18ce00b5fefd0015bf04) |
 | **Tool use with the Messages API** | `12/12` (`100%`) | [Verify Badge](https://academy.claude.com/verify/469ad9cb7fc43d86a1edb660911454a5) |
 
-#### Cloud & Enterprise AI (Google Cloud, Microsoft, IBM, AWS)
+#### Cloud & Enterprise AI (Google Cloud, Microsoft, IBM, AWS, Mercor)
 | Provider | Certification / Credential | Verification |
 | :--- | :--- | :--- |
 | **IBM SkillsBuild** | **Getting Started with Generative AI** (`Credly Digital Badge`) | [Verify on Credly](https://www.credly.com/badges/1ee424bb-230d-4fc2-98ad-a1cf5a8eb62b) |
@@ -80,6 +80,7 @@ Full-Stack Developer with **8 years of production experience** across **Python (
 | **Google Cloud** | **Introduction to Large Language Models** | [Verify Profile](https://www.skills.google/public_profiles/ef3ea570-55a5-4a91-b9b0-e160a5d338d0) |
 | **Google Cloud** | **Responsible AI: Applying AI Principles with Google Cloud** | [Verify Profile](https://www.skills.google/public_profiles/ef3ea570-55a5-4a91-b9b0-e160a5d338d0) |
 | **AWS Skill Builder** | **Introduction to Generative AI - Art of the Possible** | [Course Credential](https://skillbuilder.aws/learn/ZEVZZ1D4AS/introduction-to-generative-ai--art-of-the-possible/Y7MTGJCW1U) |
+| **Mercor Academy** | **Introduction to Agents** (`MRC-2027-5CZMGY3T`) | [Verify Credential](https://work.mercor.com/learn/verify/MRC-2027-5CZMGY3T) |
 
 ---
 
